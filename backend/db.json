@@ -1,0 +1,1356 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Reader",
+      "email": "reader@example.com",
+      "password": "reader123",
+      "role": "reader"
+    },
+    {
+      "id": 2,
+      "name": "Reporter",
+      "email": "reporter@example.com",
+      "password": "123456",
+      "role": "reporter"
+    },
+    {
+      "id": 3,
+      "name": "Editor111",
+      "email": "editor111@example.com",
+      "password": "123456",
+      "role": "editor"
+    }
+  ],
+  "breakingNews": [
+    {
+      "id": 1,
+      "name": "Tvk News",
+      "title": "India",
+      "content": "India won the match!",
+      "image": "images/vijay.jpg",
+      "dateTime": "feb 27.7.2025",
+      "time": "feb 21.3.2025",
+      "description": "The Sports category brings you the latest updates, match highlights, game analyses, player performance reviews, and tournament coverage.",
+      "media": [
+        {
+          "type": "image",
+          "url": "images/vijay.jpg"
+        },
+        {
+          "type": "video",
+          "url": "videos/newone.mp4"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Tech News",
+      "title": "India",
+      "content": "New iPhone released!",
+      "image": "images/banga.jpg",
+      "dateTime": "feb 27.7.2025",
+      "time": "feb 22.3.2025",
+      "description": "Technology brings updates about gadgets, AI breakthroughs, cybersecurity, and innovations shaping the future.",
+      "media": [
+        {
+          "type": "image",
+          "url": "images/banga.jpg"
+        },
+        {
+          "type": "video",
+          "url": "videos/newone.mp4"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Weather Alert",
+      "title": "India",
+      "content": "Heavy rain expected in Chennai.",
+      "image": "images/putin.jpg",
+      "dateTime": "feb 27.7.2025",
+      "time": "feb 23.3.2025",
+      "description": "Accurate and timely forecasts including rainfall alerts, storm tracking, climate updates, and safety information.",
+      "media": [
+        {
+          "type": "image",
+          "url": "images/putin.jpg"
+        },
+        {
+          "type": "video",
+          "url": "videos/newone.mp4"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Politicals",
+      "title": "India",
+      "content": "The government announced metro.",
+      "image": "images/money.jpg",
+      "dateTime": "feb 27.7.2025",
+      "time": "feb 23.3.2025",
+      "description": "Political news including policy changes, elections, parliament updates, and major government decisions.",
+      "media": [
+        {
+          "type": "image",
+          "url": "images/money.jpg"
+        },
+        {
+          "type": "video",
+          "url": "videos/newone.mp4"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Astrology",
+      "title": "India",
+      "content": "Daily horoscope: Favorable for new beginnings.",
+      "image": "images/gold.jpg",
+      "dateTime": "feb 27.7.2025",
+      "time": "feb 23.3.2025",
+      "description": "Daily zodiac predictions, planetary movements, spiritual insights, and remedies for personal growth.",
+      "media": [
+        {
+          "type": "image",
+          "url": "images/gold.jpg"
+        },
+        {
+          "type": "video",
+          "url": "videos/newone.mp4"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Job News",
+      "title": "India",
+      "content": "Major IT companies announce fresh hiring this quarter.",
+      "image": "images/moditrump.jpg",
+      "dateTime": "feb 27.7.2025",
+      "time": "feb 23.3.2025",
+      "description": "Hiring trends, recruitment drives, government job alerts, and career development updates.",
+      "media": [
+        {
+          "type": "image",
+          "url": "images/moditrump.jpg"
+        },
+        {
+          "type": "video",
+          "url": "videos/newone.mp4"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Education News",
+      "title": "India",
+      "content": "CBSE releases revised exam schedule for 2025.",
+      "image": "images/dmk.jpg",
+      "dateTime": "feb 27.7.2025",
+      "time": "feb 23.3.2025",
+      "description": "Exam updates, school/college notifications, admission alerts, scholarships, and academic policies.",
+      "media": [
+        {
+          "type": "image",
+          "url": "images/dmk.jpg"
+        },
+        {
+          "type": "video",
+          "url": "videos/newone.mp4"
+        }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": 1,
+      "title": "Local Event Happening in Town",
+      "content": "A cultural program is being organized this weekend.",
+      "authorId": 1,
+      "image": "images/story1.jpg",
+      "status": "approved",
+      "category": "Local News",
+      "createdAt": "2025-11-10T12:00:00Z",
+      "approved": true
+    },
+    {
+      "id": 2,
+      "title": "Metro Rail Line Expansion Announced",
+      "content": "The government announced a 10km expansion of the metro line.",
+      "authorId": 1,
+      "image": "images/story2.jpg",
+      "status": "approved",
+      "category": "City News",
+      "createdAt": "2025-11-11T09:00:00Z"
+    },
+    {
+      "id": 3,
+      "title": "New Technology Innovation in AI",
+      "content": "A breakthrough in generative AI was revealed yesterday.",
+      "authorId": 3,
+      "image": "images/story3.jpg",
+      "status": "pending",
+      "category": "Technology",
+      "createdAt": "2025-11-08T15:30:00Z"
+    },
+    {
+      "id": 4,
+      "title": "Market Sees Festival Sale Boom",
+      "content": "Shops report 50% increase in sales due to festival offers.",
+      "authorId": 1,
+      "image": "images/story4.jpg",
+      "status": "approved",
+      "category": "Business",
+      "createdAt": "2025-11-09T10:00:00Z"
+    },
+    {
+      "title": "tk",
+      "description": "djhfj;adshf ;ajsdhfjahdj",
+      "status": "pending",
+      "id": 5
+    },
+    {
+      "title": "kk",
+      "description": "jdhfa odhfjhadjdhf oihdf aiodifodaihf",
+      "status": "pending",
+      "id": 6
+    }
+  ],
+  "categories": {
+    "all": [
+      {
+        "id": 1,
+        "title": "India announces new digital education policy",
+        "image": "images/all1.jpg",
+        "description": "Major reform in education aimed at boosting digital learning.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/all1.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Stock market sees major surge this week",
+        "image": "images/all2.jpg",
+        "description": "Sensex and Nifty hit new highs due to investor confidence.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/all2.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Government to revise GST slabs soon",
+        "image": "images/all4.jpg",
+        "description": "GST changes expected to benefit MSMEs across India.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/all3.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "ISRO prepares for next lunar mission",
+        "image": "images/all5.jpg",
+        "description": "India strengthens its space research capabilities.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/all4.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "New hiring wave in IT companies",
+        "image": "images/all6.jpg",
+        "description": "Fresh graduates see increase in tech job openings.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/all5.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Schools reopen with new safety guidelines",
+        "image": "images/all7.jpg",
+        "description": "Education ministry issues detailed safety measures.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/all6.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Petrol and diesel prices reduced today",
+        "image": "images/all8.jpg",
+        "description": "Price drop brings relief to consumers nationwide.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/all7.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "title": "RBI issues new rules for UPI payments",
+        "image": "images/all9.jpg",
+        "description": "UPI transactions get updated security protocols.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/all8.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Metro expansion work begins in Chennai",
+        "image": "images/all10.jpg",
+        "description": "New routes expected to reduce traffic congestion.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/all9.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "title": "New job opportunities for fresh graduates",
+        "image": "images/all3.jpg",
+        "description": "More companies open hiring after economic recovery.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/all10.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      }
+    ],
+    "top": [
+      {
+        "id": 1,
+        "title": "PM launches national health portal",
+        "image": "images/top1.jpg",
+        "description": "New portal aims to simplify healthcare access.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/top1.jpg"
+          },
+          {
+            "type": "image",
+            "url": "images/top2.jpg"
+          },
+          {
+            "type": "image",
+            "url": "images/top3.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Sensex hits all-time high",
+        "image": "images/top2.jpg",
+        "description": "Market reaches record levels amid strong earnings.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/top2.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Heavy rainfall alert issued for 5 states",
+        "image": "images/top3.jpg",
+        "description": "IMD warns of floods and road blockages.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/top3.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "India wins series in thrilling finale",
+        "image": "images/top4.jpg",
+        "description": "Cricket fans celebrate a spectacular win.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/top4.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "New EV charging stations installed",
+        "image": "images/top5.jpg",
+        "description": "Push towards clean energy grows rapidly.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/top5.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Income tax return deadline approaching",
+        "image": "images/top6.jpg",
+        "description": "Government reminds citizens to file returns.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/top6.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Tech companies planning large investments",
+        "image": "images/top7.jpg",
+        "description": "Foreign investors eye Indian tech sector.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/top7.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "title": "India’s fastest train completes trial",
+        "image": "images/top8.jpg",
+        "description": "New train expected to boost connectivity.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/top8.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Crude oil prices drop globally",
+        "image": "images/top9.jpg",
+        "description": "Fuel cost expected to reduce soon.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/top9.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "title": "New education reforms welcomed",
+        "image": "images/top10.jpg",
+        "description": "Students and teachers appreciate the new policies.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/top10.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      }
+    ],
+    "education": [
+      {
+        "id": 1,
+        "title": "UGC announces new academic guidelines",
+        "image": "images/education1.jpg",
+        "description": "Universities to adopt updated academic structure.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/education1.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "CBSE introduces AI-based exam formats",
+        "image": "images/education2.jpg",
+        "description": "AI will help reduce question paper errors.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/education2.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Students request reduction in school fees",
+        "image": "images/education3.jpg",
+        "description": "Parents urge institutions to reduce extra fees.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/education3.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Govt to launch online skill programs",
+        "image": "images/education4.jpg",
+        "description": "Skill development initiatives for youth.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/education4.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Engineering seats increased across India",
+        "image": "images/education5.jpg",
+        "description": "More students will get admissions this year.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/education5.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "New coding courses for school kids",
+        "image": "images/education6.jpg",
+        "description": "Coding made part of modern school curriculum.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/education6.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Scholarships announced for rural students",
+        "image": "images/education7.jpg",
+        "description": "Government pushes rural education forward.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/education7.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Exam schedule for 2025 released",
+        "image": "images/education8.jpg",
+        "description": "Boards publish full exam timetable.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/education8.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "title": "NAAC releases new college rankings",
+        "image": "images/education9.jpg",
+        "description": "Top universities ranked based on quality.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/education9.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "title": "E-learning platforms see massive growth",
+        "image": "images/education10.jpg",
+        "description": "Online learning becomes mainstream.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/education10.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newtwo.mp4"
+          }
+        ]
+      }
+    ],
+    "politics": [
+      {
+        "id": 1,
+        "title": "Parliament winter session begins",
+        "image": "images/politics1.jpg",
+        "description": "Important bills expected in this session.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/politics1.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "New bill introduced for data privacy",
+        "image": "images/politics2.jpg",
+        "description": "Government focuses on protecting user data.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/politics2.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "State elections witness huge turnout",
+        "image": "images/politics3.jpg",
+        "description": "Voters show strong participation.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/politics3.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Leaders meet to discuss development",
+        "image": "images/politics4.jpg",
+        "description": "Multi-party meeting held for development plans.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/politics4.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Opposition demands special committee",
+        "image": "images/politics5.jpg",
+        "description": "Debate continues on national issues.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/politics5.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Policy reforms expected next quarter",
+        "image": "images/politics6.jpg",
+        "description": "Reforms to focus on public welfare.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/politics6.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Cabinet reshuffle announced",
+        "image": "images/politics7.jpg",
+        "description": "New ministers assigned key positions.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/politics7.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "title": "India signs new global agreements",
+        "image": "images/politics8.jpg",
+        "description": "Foreign policies strengthened at international level.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/politics8.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Survey reveals shift in public opinion",
+        "image": "images/politics9.jpg",
+        "description": "People express views on upcoming elections.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/politics9.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Election commission updates rules",
+        "image": "images/politics10.jpg",
+        "description": "New guidelines to ensure fair elections.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/politics10.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": 1,
+        "title": "RBI increases repo rate by 25 bps",
+        "image": "images/business1.jpg",
+        "description": "Banking system adjusts to new financial changes.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/business1.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "IT industry plans major hiring",
+        "image": "images/business2.jpg",
+        "description": "Tech companies expand their workforce.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/business2.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Gold prices rise sharply",
+        "image": "images/business3.jpg",
+        "description": "Gold markets witness serious demand.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/business3.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Startups receive huge funding",
+        "image": "images/business4.jpg",
+        "description": "Startup ecosystem grows stronger in India.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/business4.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Rupee strengthens against US dollar",
+        "image": "images/business5.jpg",
+        "description": "Currency gains momentum in global market.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/business5.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Exports grow after new policy",
+        "image": "images/business6.jpg",
+        "description": "Exporters benefit from government support.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/business6.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Automobile sales rise ahead of festivals",
+        "image": "images/business7.jpg",
+        "description": "Car and bike sales show upward trend.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/business7.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Real estate market recovers",
+        "image": "images/business8.jpg",
+        "description": "Housing demand increases in metro cities.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/business8.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Banks report strong quarterly results",
+        "image": "images/business9.jpg",
+        "description": "Financial sector shows positive performance.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/business9.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "title": "New investment rules for NRIs",
+        "image": "images/business10.jpg",
+        "description": "NRIs get new benefits for investing in India.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/business10.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      }
+    ],
+    "job": [
+      {
+        "id": 1,
+        "title": "Govt announces 10,000 new vacancies",
+        "image": "images/job1.jpg",
+        "description": "Large recruitment drive begins soon.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/job1.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Private companies begin new hiring cycle",
+        "image": "images/job2.jpg",
+        "description": "Multiple sectors open job positions.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/job2.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Skill development program launched",
+        "image": "images/job3.jpg",
+        "description": "Youth encouraged to upskill.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/job3.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Bank recruitment notifications released",
+        "image": "images/job4.jpg",
+        "description": "Major banks begin nationwide hiring.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/job4.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "More engineering jobs available",
+        "image": "images/job5.jpg",
+        "description": "Engineering sector sees job boom.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/job5.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Freshers receive higher salary offers",
+        "image": "images/job6.jpg",
+        "description": "Salary packages improve across companies.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/job6.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Remote job opportunities increasing",
+        "image": "images/job7.jpg",
+        "description": "Companies offer work-from-home roles.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/job8.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Govt releases exam schedule",
+        "image": "images/job8.jpg",
+        "description": "Exam dates announced for government jobs.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/job9.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Railway recruitment starts",
+        "image": "images/job9.jpg",
+        "description": "Railways to hire for technical and non-technical roles.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/job1.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "title": "IT sector sees strong hiring comeback",
+        "image": "images/job10.jpg",
+        "description": "IT companies open thousands of new roles."
+      }
+    ],
+    "astrology": [
+      {
+        "id": 1,
+        "title": "Weekly horoscope brings positive energy",
+        "image": "images/astrology1.jpg",
+        "description": "Planetary movements suggest growth this week.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/astrology1.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Experts warn of major planetary shift",
+        "image": "images/astrology2.jpg",
+        "description": "Astrologers predict changes in personal luck.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/astrology2.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Jupiter transition brings opportunities",
+        "image": "images/astrology3.jpg",
+        "description": "Good time to start new projects.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/astrology3.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Horoscope predicts financial gains",
+        "image": "images/astrology4.jpg",
+        "description": "Money flow looks positive for many zodiac signs.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/astrology4.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Astrologers suggest simple remedies",
+        "image": "images/astrology5.jpg",
+        "description": "Small steps recommended for success.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/astrology5.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Moon phase may affect decisions",
+        "image": "images/astrology6.jpg",
+        "description": "People may feel emotionally sensitive.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/astrology6.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Sun transit brings strong confidence",
+        "image": "images/astrology7.jpg",
+        "description": "New opportunities likely for many.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/astrology7.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Daily predictions for all zodiac signs",
+        "image": "images/astrology8.jpg",
+        "description": "Find out what your day looks like.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/astrology8.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Astrology tips for career success",
+        "image": "images/astrology9.jpg",
+        "description": "Small changes can improve career luck.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/astrology9.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Lucky numbers and colors for today",
+        "image": "images/astrology10.jpg",
+        "description": "Daily luck indicators for each sign.",
+        "media": [
+          {
+            "type": "image",
+            "url": "images/astrology10.jpg"
+          },
+          {
+            "type": "video",
+            "url": "videos/newone.mp4"
+          }
+        ]
+      }
+    ]
+  }
+}
